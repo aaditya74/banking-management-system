@@ -1,0 +1,8 @@
+CUST1751540076448|Ramesh Sharma|ramesh.sharma@example.com|9876543210|12 Green Park, Delhi|Thu Jul 03 16:24:36 2025
+CUST175154007628|Anita Verma|anita.verma@example.com|9876543211|45 MG Road, Mumbai|Thu Jul 03 16:24:36 2025
+CUST1751540076520|Rahul Mehta|rahul.mehta@example.com|9876543212|76 BTM Layout, Bangalore|Thu Jul 03 16:24:36 2025
+CUST1751540076255|Priya Kapoor|priya.kapoor@example.com|9876543213|88 Salt Lake, Kolkata|Thu Jul 03 16:24:36 2025
+CUST1751540076139|Sneha Iyer|sneha.iyer@example.com|9876543215|9 Adyar, Chennai|Thu Jul 03 16:24:36 2025
+CUST1751540076662|Arjun Reddy|arjun.reddy@example.com|9876543216|21 Jubilee Hills, Hyderabad|Thu Jul 03 16:24:36 2025
+CUST1751540076707|Kavita Desai|kavita.desai@example.com|9876543217|5 Paldi, Ahmedabad|Thu Jul 03 16:24:36 2025
+CUST1763269610310|aditya|aditya@gmail.com|12345678|2345rtwfsdghr|Sun Nov 16 10:36:50 2025
